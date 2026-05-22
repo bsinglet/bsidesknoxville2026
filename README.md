@@ -1,4 +1,4 @@
-# bsidesknoxville2026
+# Game Hacking Bootcamp: Zero to Cheater in 45 minutes
 > [!IMPORTANT]
 > This repo is still being updated, check back in a few days for more resources, but I wanted to make sure attenedees from the conference today had some resources right away
 
